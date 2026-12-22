@@ -1,0 +1,13 @@
+{
+  "kontora": 1,
+  "name": "Plugin test",
+  "description": "A plugin that only says its version: made to test how Kontora installs and updates one.",
+  "app": { "name": "Plugin test", "page": "app/index.html", "icon": "apps" },
+  "tools": [
+    {
+      "name": "plugin_test_version",
+      "description": "Says which version of the Plugin test plugin is installed.",
+      "run": "sh $KONTORA_PLUGIN/version.sh"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Plugin test</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 24px;
+        background: var(--kontora-bg, #0a0a0a);
+        color: var(--kontora-text, #eee);
+        font: 14px/1.5 var(--kontora-sans, sans-serif);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Plugin test</h1>
+    <p id="version">Version 1.0.0</p>
+    <script src="/extension-apps/kontora.js"></script>
+    <script>
+      Kontora.connect();
+    </script>
+  </body>
+</html>
